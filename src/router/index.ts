@@ -119,7 +119,7 @@ export const asyncRouterMap: AppRouteRecordRaw[] = [
     name: 'ExternalLink',
     children: [
       {
-        path: 'https://element-plus-admin-doc.cn/',
+        path: 'http://localhost/',
         name: 'DocumentLink',
         meta: {
           title: t('router.document'),

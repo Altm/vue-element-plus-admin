@@ -105,7 +105,7 @@ export default [
               title: '文档',
               children: [
                 {
-                  path: 'https://element-plus-admin-doc.cn/',
+                  path: 'http://localhost/',
                   name: 'DocumentLink',
                   status: Mock.Random.integer(0, 1),
                   id: 5,

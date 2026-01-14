@@ -45,7 +45,7 @@ const adminList = [
     name: 'ExternalLink',
     children: [
       {
-        path: 'https://element-plus-admin-doc.cn/',
+        path: 'http://localhost/',
         name: 'DocumentLink',
         meta: {
           title: 'router.document',
@@ -684,7 +684,7 @@ const testList: string[] = [
   '/dashboard/analysis',
   '/dashboard/workplace',
   'external-link',
-  'https://element-plus-admin-doc.cn/',
+  'http://localhost/',
   '/guide',
   '/guide/index',
   '/components',
@@ -810,7 +810,7 @@ const menus = [
       id: 4,
       children: [
         {
-          path: 'https://element-plus-admin-doc.cn/',
+          path: 'http://localhost/',
           name: 'DocumentLink',
           status: Mock.Random.integer(0, 1),
           id: 5,
@@ -1032,7 +1032,7 @@ const menus = [
       path: '/external-link',
       component: '#',
       meta: {
-        title: '文档',
+        title: 'Documentation',
         icon: 'vi-clarity:document-solid'
       },
       name: 'ExternalLink',
@@ -1040,12 +1040,12 @@ const menus = [
       id: 4,
       children: [
         {
-          path: 'https://element-plus-admin-doc.cn/',
+          path: 'http://localhost/',
           name: 'DocumentLink',
           status: Mock.Random.integer(0, 1),
           id: 5,
           meta: {
-            title: '文档'
+            title: 'Documentation'
           }
         }
       ]
