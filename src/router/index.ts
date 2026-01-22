@@ -113,6 +113,27 @@ export const asyncRouterMap: AppRouteRecordRaw[] = [
     ]
   },
   {
+    path: '/inventory',
+    component: Layout,
+    redirect: '/inventory/overview',
+    name: 'Inventory',
+    meta: {
+      title: 'Инвентарь',
+      icon: 'vi-ant-design:appstore-filled'
+    },
+    children: [
+      {
+        path: 'overview',
+        component: () => import('@/views/Cavina/Inventory.vue'),
+        name: 'InventoryOverview',
+        meta: {
+          title: 'Каталог и остатки',
+          noCache: true
+        }
+      }
+    ]
+  },
+  {
     path: '/external-link',
     component: Layout,
     meta: {},

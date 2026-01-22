@@ -3,9 +3,13 @@ export interface UserLoginType {
   password: string
 }
 
+export interface LoginToken {
+  access_token: string
+  token_type: string
+}
+
 export interface UserType {
   username: string
-  password: string
   role: string
   roleId: string
 }
